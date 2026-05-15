@@ -203,15 +203,10 @@ function showTextInsideGameElement({
   textElement.style.zIndex = "1000";
   game.appendChild(textElement);
 }
-function full_hp()
+function showhp()
 {
-
-}
-function blank_hp()
-{
-  
-}
-function endGame() {
+  for (var i = 0;i <3; i++) {
+    0[ct<3end++me() {
   gameOver = true;
   stopRunAnimation();
   stopScore();

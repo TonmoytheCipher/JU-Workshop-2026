@@ -34,8 +34,9 @@ body {
   }
 
   #hpfull{
-    align-items: top center;
-    position: absolute;
+    /*align-items: top center;*/
+    /*position: flex;*/
+    justify-items: center;
     left : 50px;
     width: 40px;
     height: 30px;
