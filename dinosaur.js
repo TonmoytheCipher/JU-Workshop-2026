@@ -72,9 +72,21 @@ function moveTree() {
     // reset the tree position to the right again
     if (treePosition < -40) {
       treePosition = 600;
+      if(score > 20)
+      {
+          treePosition = Math.floor(600 + Math.random()*1000);
+          if(treePosition > 1000)
+          {
+            treePosition = 1000;
+          }
 
+      }
+      else
+      {
+              treePosition = 600;
+      }
       // Set random tree height in between 50px-70px after 200 score
-      if (score > 200) {
+      if (score > 20) {
         const randomHeight = Math.floor(Math.random() * 20) + 50;
         tree.style.height = randomHeight + "px";
         tree.style.width = 48 * (randomHeight / 100) + "px";
@@ -84,7 +96,7 @@ function moveTree() {
         tree.style.width = "24px";
       }
     }
-    tree.style.left = treePosition + "px";
+      tree.style.left = treePosition + "px";
   }, 20);
 }
 
