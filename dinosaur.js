@@ -1,6 +1,7 @@
 let dino = document.getElementById("dino");
 let tree = document.getElementById("tree");
 let game = document.getElementById("game");
+let hp = document.getElementById("hp");
 let restartBtn = document.getElementById("restartBtn");
 
 let isJumping = false;
@@ -260,7 +261,8 @@ function restartGame() {
   if (gameOverText) {
     gameOverText.remove();
   }
-  startRunAnimation();
+  location.reload();
+
   // // Show 'Restart button pressed' text if it is not there
   // const previousRestartText = document.getElementById("restartMessage");
   // if (!previousRestartText) {

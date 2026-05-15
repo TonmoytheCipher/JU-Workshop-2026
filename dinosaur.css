@@ -32,6 +32,16 @@ body {
     background-size: contain;
     background-position: left bottom;
   }
+
+  #hp{
+    align-content: center;
+    size: 100%;
+    left: 50px;
+    width: 44px;
+    height: 48px;
+    position: center;
+    background-image: url("images/full_life.png");
+  }
   
   #tree {
     position: absolute;
