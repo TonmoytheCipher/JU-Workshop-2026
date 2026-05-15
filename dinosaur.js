@@ -260,7 +260,6 @@ function restartGame() {
   if (gameOverText) {
     gameOverText.remove();
   }
-  startRunAnimation();
   // // Show 'Restart button pressed' text if it is not there
   // const previousRestartText = document.getElementById("restartMessage");
   // if (!previousRestartText) {
