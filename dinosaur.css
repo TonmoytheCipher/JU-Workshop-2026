@@ -33,14 +33,27 @@ body {
     background-position: left bottom;
   }
 
-  #hp{
-    align-content: center;
-    size: 100%;
-    left: 50px;
-    width: 44px;
-    height: 48px;
-    position: center;
+  #hpfull{
+    align-items: top center;
+    position: absolute;
+    left : 50px;
+    width: 40px;
+    height: 30px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
     background-image: url("images/full_life.png");
+  }
+  #hpblank{
+    align-items: top center;
+    position: absolute;
+    left : 50px;
+    width: 40px;
+    height: 30px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+    background-image: url("images/blank_life.png");
   }
   
   #tree {
