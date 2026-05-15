@@ -72,7 +72,7 @@ function moveTree() {
     // reset the tree position to the right again
     if (treePosition < -40) {
       treePosition = 600;
-      if(score > 20)
+      if(score > 200)
       {
           treePosition = Math.floor(600 + Math.random()*1000);
           if(treePosition > 1000)
@@ -260,20 +260,21 @@ function restartGame() {
   if (gameOverText) {
     gameOverText.remove();
   }
+  startRunAnimation();
+  // // Show 'Restart button pressed' text if it is not there
+  // const previousRestartText = document.getElementById("restartMessage");
+  // if (!previousRestartText) {
+  //   showTextInsideGameElement({
+  //     id: "restartMessage",
+  //     text: "Restart button pressed",
+  //     top: "50%",
+  //     left: "50%",
+  //     right: "",
+  //     fontSize: "20px",
+  //     transform: "translate(-50%, -50%)",
+  //   });
+  // }
 
-  // Show 'Restart button pressed' text if it is not there
-  const previousRestartText = document.getElementById("restartMessage");
-  if (!previousRestartText) {
-    showTextInsideGameElement({
-      id: "restartMessage",
-      text: "Restart button pressed",
-      top: "50%",
-      left: "50%",
-      right: "",
-      fontSize: "20px",
-      transform: "translate(-50%, -50%)",
-    });
-  }
 }
 
 // Add restart button event listener
