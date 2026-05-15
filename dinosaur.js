@@ -25,7 +25,16 @@ document.addEventListener("keydown", function (event) {
     jump();
   }
 });
-
+// if(score != 0 && score >20) {
+//   runSpeed = runSpeed+100;
+// }
+// function speed()
+// {
+//   if(score != 0 && score >20) {
+//   runSpeed = runSpeed+100;
+//   }
+// }
+// speed();
 function jump() {
   if (isJumping || gameOver) return;
   isJumping = true;
@@ -54,7 +63,9 @@ function jump() {
 function moveTree() {
   treeIntervalId = setInterval(() => {
     if (gameOver) return;
-
+    if(score != 0 && score % 100 == 0) {
+     runSpeed = runSpeed+1;
+    }
     treePosition -= runSpeed;
 
     // When the tree is out of the screen
